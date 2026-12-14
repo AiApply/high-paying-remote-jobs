@@ -1,2 +1,11 @@
-# high-paying-remote-jobs
-High-paying remote jobs, updated daily.
+# High-Paying Remote Jobs
+
+Remote roles paying $150k or more at US companies, open to US-based candidates. Rebuilt daily from [AIApply](https://aiapply.co?utm_source=github&utm_medium=readme&utm_campaign=high-paying-remote-jobs&utm_content=readme-header)'s job index.
+
+The job list is coming soon. In the meantime, [get matched to roles on AIApply](https://aiapply.co?utm_source=github&utm_medium=readme&utm_campaign=high-paying-remote-jobs&utm_content=readme-header).
+
+**More lists:** [Software Engineer](https://github.com/AiApply/remote-software-engineer-jobs) · [Data & Analytics](https://github.com/AiApply/remote-data-analyst-jobs) · [Entry-Level](https://github.com/AiApply/entry-level-remote-jobs) · [$150k+](https://github.com/AiApply/high-paying-remote-jobs)
+
+## About
+
+Maintained by [AIApply](https://aiapply.co?utm_source=github&utm_medium=readme&utm_campaign=high-paying-remote-jobs&utm_content=readme-footer).
