@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T03:16:41+00:00",
+ "updated": "2026-12-28T03:16:22+00:00",
  "count": 400,
  "jobs": [
   {
-   "id": "eXw8yXd5D1kZWBM",
+   "id": "CWMCRVLrY6A4SNv",
    "title": "Software Engineer, AI Agents",
    "company": "True Talent Solutions Partners",
-   "url": "https://aiapply.co/jobs/eXw8yXd5D1kZWBM?l=2250f&utm_source=github&utm_medium=readme&utm_content=eXw8yXd5D1kZWBM&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/CWMCRVLrY6A4SNv?l=2250f&utm_source=github&utm_medium=readme&utm_content=CWMCRVLrY6A4SNv&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 200000.0,
@@ -18,134 +18,427 @@
     "Software"
    ],
    "skills": [
-    "AI Architecture",
-    "AI Product Development",
-    "AI Prototyping",
-    "Applied Machine Learning",
+    "AI Application Development",
+    "Artificial Intelligence",
     "Backend Architecture",
-    "Data Agents",
+    "Data Engineering",
     "Large Language Models",
-    "Product Development",
+    "Machine Learning",
+    "Product Engineering",
+    "Prototyping",
     "Software Engineering",
     "TypeScript"
    ],
-   "posted": "2026-12-27T01:15:00Z"
+   "posted": "2026-12-28T01:19:37Z"
   },
   {
-   "id": "9cZ1GnNjJ4ct8XA",
-   "title": "Director, Applied AI",
-   "company": "True Talent Solutions Partners",
-   "url": "https://aiapply.co/jobs/9cZ1GnNjJ4ct8XA?l=2250f&utm_source=github&utm_medium=readme&utm_content=9cZ1GnNjJ4ct8XA&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "id": "4vnqy8XAibel2N5",
+   "title": "Sr. Software Engineer (DMV- Remote With Travel)",
+   "company": "Fairwinds Technologies",
+   "url": "https://aiapply.co/jobs/4vnqy8XAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4vnqy8XAibel2N5&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
-   "states": [],
-   "salary_min": 185000.0,
-   "salary_max": 225000.0,
-   "salary_period": "year",
-   "experience": "Director",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
+   "states": [
+    "MD",
+    "VA",
+    "DE",
+    "DC"
    ],
-   "skills": [
-    "Applied AI",
-    "Azure",
-    "LLM Application Development",
-    "Next.js",
-    "Python",
-    "React",
-    "Relational Databases",
-    "Snowflake",
-    "Software Engineering",
-    "SQL"
-   ],
-   "posted": "2026-12-27T00:48:38Z"
-  },
-  {
-   "id": "FwENkhsW4tE9fDr",
-   "title": "Engineering Manager",
-   "company": "True Talent Solutions Partners",
-   "url": "https://aiapply.co/jobs/FwENkhsW4tE9fDr?l=2250f&utm_source=github&utm_medium=readme&utm_content=FwENkhsW4tE9fDr&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 225000.0,
-   "salary_max": 300000.0,
-   "salary_period": "year",
-   "experience": "Manager",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Backend Development",
-    "Career Development",
-    "Engineering Management",
-    "Hiring",
-    "People Management",
-    "Performance Management",
-    "Planning",
-    "Production Coding",
-    "Software Engineering",
-    "TypeScript"
-   ],
-   "posted": "2026-12-27T00:44:59Z"
-  },
-  {
-   "id": "kCRSV8EpNbmd5Yl",
-   "title": "Frontline Sales Manager, Enterprise, Strategic and AI Native",
-   "company": "True Talent Solutions Partners",
-   "url": "https://aiapply.co/jobs/kCRSV8EpNbmd5Yl?l=2250f&utm_source=github&utm_medium=readme&utm_content=kCRSV8EpNbmd5Yl&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 180000.0,
-   "salary_max": 250000.0,
-   "salary_period": "year",
-   "experience": "Manager",
-   "job_type": "Full-time",
-   "categories": [
-    "Sales"
-   ],
-   "skills": [
-    "AI Infrastructure",
-    "B2B Sales",
-    "Enterprise Sales",
-    "Hiring",
-    "Proof of Concept",
-    "Quota Management",
-    "Recruiting",
-    "Sales Management",
-    "Team Building",
-    "Technical Sales"
-   ],
-   "posted": "2026-12-26T22:30:04Z"
-  },
-  {
-   "id": "zZUKOW76wJ1N7Bj",
-   "title": "Enterprise Account Executive, East Coast",
-   "company": "True Talent Solutions Partners",
-   "url": "https://aiapply.co/jobs/zZUKOW76wJ1N7Bj?l=2250f&utm_source=github&utm_medium=readme&utm_content=zZUKOW76wJ1N7Bj&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
    "salary_min": 150000.0,
    "salary_max": 200000.0,
    "salary_period": "year",
    "experience": "Senior",
    "job_type": "Full-time",
    "categories": [
-    "Sales"
+    "Technology"
    ],
    "skills": [
-    "Account management",
-    "Cybersecurity sales",
-    "Enterprise sales",
-    "Executive outreach",
-    "Forecasting",
-    "Full-cycle sales",
-    "Pipeline generation",
-    "Product demonstrations",
-    "Sales discovery",
-    "Territory planning"
+    "5G",
+    "C",
+    "C++",
+    "Embedded Software Development",
+    "Linux",
+    "OpenAirInterface",
+    "OSI Model",
+    "Radio Software Development",
+    "Real-Time Systems Debugging",
+    "Wireless Communications"
    ],
-   "posted": "2026-12-26T22:28:07Z"
+   "posted": "2026-12-27T23:44:27Z"
+  },
+  {
+   "id": "eXwbild5D1kZWBM",
+   "title": "Software Engineer, Distributed Systems (Core)",
+   "company": "True Talent Solutions Partners",
+   "url": "https://aiapply.co/jobs/eXwbild5D1kZWBM?l=2250f&utm_source=github&utm_medium=readme&utm_content=eXwbild5D1kZWBM&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 180000.0,
+   "salary_max": 320000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "Backend engineering",
+    "Data streaming",
+    "Data synchronization",
+    "Distributed systems",
+    "Kafka",
+    "Performance optimization",
+    "Reliability engineering",
+    "Scalability engineering",
+    "SQL databases",
+    "Systems design"
+   ],
+   "posted": "2026-12-27T18:12:17Z"
+  },
+  {
+   "id": "7pOHzMRAx6uNV4j",
+   "title": "Staff Software Engineering Manager",
+   "company": "True Talent Solutions Partners",
+   "url": "https://aiapply.co/jobs/7pOHzMRAx6uNV4j?l=2250f&utm_source=github&utm_medium=readme&utm_content=7pOHzMRAx6uNV4j&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 190000.0,
+   "salary_max": 225000.0,
+   "salary_period": "year",
+   "experience": "Manager",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "AI-Assisted Development",
+    "Automated Testing",
+    "Continuous Integration",
+    "CSS",
+    "Front-End Architecture",
+    "JavaScript",
+    "People Management",
+    "React",
+    "Software Engineering",
+    "TypeScript"
+   ],
+   "posted": "2026-12-27T18:10:41Z"
+  },
+  {
+   "id": "Zu6aGEpxgLvw2kc",
+   "title": "Engineering Manager",
+   "company": "True Talent Solutions Partners",
+   "url": "https://aiapply.co/jobs/Zu6aGEpxgLvw2kc?l=2250f&utm_source=github&utm_medium=readme&utm_content=Zu6aGEpxgLvw2kc&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 165000.0,
+   "salary_max": 205000.0,
+   "salary_period": "year",
+   "experience": "Manager",
+   "job_type": "Full-time",
+   "categories": [
+    "Management & Leadership"
+   ],
+   "skills": [
+    "Full-Stack Development",
+    "Go",
+    "Java",
+    "Kotlin",
+    "People Management",
+    "PostgreSQL",
+    "Python",
+    "React",
+    "Software Engineering",
+    "TypeScript"
+   ],
+   "posted": "2026-12-27T18:08:11Z"
+  },
+  {
+   "id": "voKdHX57zEn2YHq",
+   "title": "AI Field Engineer, AI Natives",
+   "company": "True Talent Solutions Partners",
+   "url": "https://aiapply.co/jobs/voKdHX57zEn2YHq?l=2250f&utm_source=github&utm_medium=readme&utm_content=voKdHX57zEn2YHq&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 176000.0,
+   "salary_max": 228000.0,
+   "salary_period": "year",
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "AI Engineering",
+    "Direct Preference Optimization (DPO)",
+    "Inference Serving",
+    "Large Language Models",
+    "LLM Fine-Tuning",
+    "Machine Learning",
+    "Production AI Systems",
+    "Python",
+    "Reinforcement Fine-Tuning (RFT)",
+    "Supervised Fine-Tuning (SFT)"
+   ],
+   "posted": "2026-12-27T17:45:18Z"
+  },
+  {
+   "id": "RM4v5bV0PtgE5as",
+   "title": "Senior Cloud Platform Engineer - Control Plane",
+   "company": "ClickHouse",
+   "url": "https://aiapply.co/jobs/RM4v5bV0PtgE5as?l=2250f&utm_source=github&utm_medium=readme&utm_content=RM4v5bV0PtgE5as&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 150000.0,
+   "salary_max": 240000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Amazon SQS",
+    "AWS",
+    "Cloud Architecture",
+    "Cloud Infrastructure Engineering",
+    "Cloud Networking",
+    "Cloud Security",
+    "Kubernetes",
+    "Node.js",
+    "Public APIs",
+    "RDBMS"
+   ],
+   "posted": "2026-12-27T16:36:02Z"
+  },
+  {
+   "id": "HIDHsUv98UK2cy5",
+   "title": "Chief Medical Officer",
+   "company": "Lemonaid Health",
+   "url": "https://aiapply.co/jobs/HIDHsUv98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HIDHsUv98UK2cy5&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 250000.0,
+   "salary_max": 250000.0,
+   "salary_period": "year",
+   "experience": "Executive",
+   "job_type": "Full-time",
+   "categories": [
+    "Healthcare"
+   ],
+   "skills": [
+    "Clinical leadership",
+    "Clinical program development",
+    "Clinical program scaling",
+    "Compounding pharmacy",
+    "Digital health",
+    "Medical protocol development",
+    "Patient safety",
+    "Pharmacy law and regulation",
+    "Quality assurance",
+    "Telehealth"
+   ],
+   "posted": "2026-12-27T15:04:16Z"
+  },
+  {
+   "id": "tA09THgovkKdfj3",
+   "title": "Salesforce Technical Architect - Remote",
+   "company": "VXForward",
+   "url": "https://aiapply.co/jobs/tA09THgovkKdfj3?l=2250f&utm_source=github&utm_medium=readme&utm_content=tA09THgovkKdfj3&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 187200.0,
+   "salary_max": 197600.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Data Integration",
+    "Requirements Analysis",
+    "Salesforce CRM",
+    "Salesforce Data Cloud",
+    "Salesforce Marketing Cloud",
+    "Technical Design",
+    "Technical Documentation",
+    "WebSDK"
+   ],
+   "posted": "2026-12-27T12:11:44Z"
+  },
+  {
+   "id": "X5ai3bf0LmV6Fs4",
+   "title": "Distinguished Architect - Asset and Infrastructure Transformation - Remote",
+   "company": "Amtrak",
+   "url": "https://aiapply.co/jobs/X5ai3bf0LmV6Fs4?l=2250f&utm_source=github&utm_medium=readme&utm_content=X5ai3bf0LmV6Fs4&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 179300.0,
+   "salary_max": 232416.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "architecture",
+    "asset management",
+    "cloud computing",
+    "digital twins",
+    "enterprise architecture",
+    "machine learning",
+    "predictive maintenance",
+    "stakeholder management",
+    "streaming analytics",
+    "system integration"
+   ],
+   "posted": "2026-12-27T08:00:00Z"
+  },
+  {
+   "id": "tAwBTMgovkKdfj3",
+   "title": "Director, Data Center Solutions Architect",
+   "company": "Celestica International LP",
+   "url": "https://aiapply.co/jobs/tAwBTMgovkKdfj3?l=2250f&utm_source=github&utm_medium=readme&utm_content=tAwBTMgovkKdfj3&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 165000.0,
+   "salary_max": 228000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Customer relationship management",
+    "Data center networking",
+    "Hyperscale cloud architecture",
+    "Leadership in technical roles",
+    "Network architecture",
+    "Network automation",
+    "Network hardware",
+    "Python scripting",
+    "Routing protocols (BGP, OSPF, ISIS)",
+    "Telemetry and observability tools"
+   ],
+   "posted": "2026-12-27T02:01:00Z"
+  },
+  {
+   "id": "3JcFvd8NbQpMk7J",
+   "title": "Vice President, BioPharma Marketing & COE Operations",
+   "company": "Danaher Corporation",
+   "url": "https://aiapply.co/jobs/3JcFvd8NbQpMk7J?l=2250f&utm_source=github&utm_medium=readme&utm_content=3JcFvd8NbQpMk7J&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 260000.0,
+   "salary_max": 300000.0,
+   "salary_period": "year",
+   "experience": "Executive",
+   "job_type": "Full-time",
+   "categories": [
+    "Management & Leadership"
+   ],
+   "skills": [
+    "Account-based marketing",
+    "BioPharma marketing strategy",
+    "Commercial operations",
+    "Customer engagement",
+    "Demand generation",
+    "Enterprise operating model design",
+    "Market positioning",
+    "Market research",
+    "Marketing strategy",
+    "Value proposition development"
+   ],
+   "posted": "2026-12-27T00:00:00Z"
+  },
+  {
+   "id": "X5biuGf0LmV6Fs4",
+   "title": "Vice President, CRO & Strategic Partner Network",
+   "company": "Danaher Corporation",
+   "url": "https://aiapply.co/jobs/X5biuGf0LmV6Fs4?l=2250f&utm_source=github&utm_medium=readme&utm_content=X5biuGf0LmV6Fs4&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 270000.0,
+   "salary_max": 300000.0,
+   "salary_period": "year",
+   "experience": "Executive",
+   "job_type": "Full-time",
+   "categories": [
+    "Management & Leadership"
+   ],
+   "skills": [
+    "Alliance management",
+    "Companion diagnostics",
+    "Diagnostics commercialization",
+    "Executive leadership",
+    "In vitro diagnostics",
+    "Laboratory-developed tests",
+    "Negotiation",
+    "Partnership strategy",
+    "Precision medicine",
+    "Strategic partnerships"
+   ],
+   "posted": "2026-12-27T00:00:00Z"
+  },
+  {
+   "id": "bqTjw8rG6s4ta3T",
+   "title": "Medical Science Liaison- Northeast Rare Disease",
+   "company": "Alfasigma",
+   "url": "https://aiapply.co/jobs/bqTjw8rG6s4ta3T?l=2250f&utm_source=github&utm_medium=readme&utm_content=bqTjw8rG6s4ta3T&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 170000.0,
+   "salary_max": 220000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Healthcare"
+   ],
+   "skills": [
+    "Clinical research support",
+    "Congress planning",
+    "Healthcare provider engagement",
+    "Liver disease",
+    "Medical affairs",
+    "Medical insights synthesis",
+    "Rare disease",
+    "Scientific communication",
+    "Scientific literature review",
+    "Thought leader relationship management"
+   ],
+   "posted": "2026-12-27T00:00:00Z"
+  },
+  {
+   "id": "sPQcOKjKulp4kyJ",
+   "title": "Vice President, Strategic Pharma Partnerships & CDx Growth - Leica Biosystems",
+   "company": "Danaher Corporation",
+   "url": "https://aiapply.co/jobs/sPQcOKjKulp4kyJ?l=2250f&utm_source=github&utm_medium=readme&utm_content=sPQcOKjKulp4kyJ&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 280000.0,
+   "salary_max": 300000.0,
+   "salary_period": "year",
+   "experience": "Executive",
+   "job_type": "Full-time",
+   "categories": [
+    "Management & Leadership"
+   ],
+   "skills": [
+    "Biomarker Strategy",
+    "Biopharma Relationship Management",
+    "Commercial Strategy",
+    "Companion Diagnostics",
+    "Forecasting",
+    "Market Intelligence",
+    "Pharma Partnerships",
+    "Precision Medicine",
+    "Strategic Account Management",
+    "Strategic Growth"
+   ],
+   "posted": "2026-12-27T00:00:00Z"
   },
   {
    "id": "Zu6dQrpxgLvw2kc",
@@ -177,14 +470,14 @@
    "posted": "2026-12-26T17:16:55Z"
   },
   {
-   "id": "4vnAQyXAibel2N5",
-   "title": "Salesforce Technical Architect - Remote",
-   "company": "VXForward",
-   "url": "https://aiapply.co/jobs/4vnAQyXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4vnAQyXAibel2N5&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "id": "0Nb39vkW1HFPjOC",
+   "title": "EWM Solution Architect",
+   "company": "Syntax",
+   "url": "https://aiapply.co/jobs/0Nb39vkW1HFPjOC?l=2250f&utm_source=github&utm_medium=readme&utm_content=0Nb39vkW1HFPjOC&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
-   "salary_min": 187200.0,
-   "salary_max": 197600.0,
+   "salary_min": 150000.0,
+   "salary_max": 180000.0,
    "salary_period": "year",
    "experience": "Senior",
    "job_type": "Full-time",
@@ -192,18 +485,18 @@
     "Technology"
    ],
    "skills": [
-    "Data Integration",
-    "Proof of Concept (POC) Development",
-    "Requirements Analysis",
-    "Salesforce CRM",
-    "Salesforce Data Cloud (Data 360)",
-    "Salesforce Marketing Cloud",
-    "Solution Architecture",
-    "Technical Design",
-    "Technical Documentation",
-    "WebSDK"
+    "Analytical Problem Solving",
+    "Customer Consulting",
+    "Logistics Solution Design",
+    "Pre-sales",
+    "SAP Extended Warehouse Management (EWM)",
+    "SAP Fiori",
+    "SAP Implementation",
+    "SAP Logistics",
+    "SAP MM",
+    "Solution Architecture"
    ],
-   "posted": "2026-12-26T11:20:51Z"
+   "posted": "2026-12-26T08:00:00Z"
   },
   {
    "id": "9cZSm5NjJ4ct8XA",
@@ -240,7 +533,7 @@
    "id": "BFmZ7YW6dDpi3xf",
    "title": "Senior Manager, Fund Administration - Transamerica AM",
    "company": "Transamerica",
-   "url": "https://aiapply.co/jobs/BFmZ7YW6dDpi3xf?l=2250f&utm_source=github&utm_medium=readme&utm_content=BFmZ7YW6dDpi3xf&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/BFmZ7YW6dDpi3xf?l=2250f&utm_source=github&utm_medium=readme&utm_content=BFmZ7YW6dDpi3xf&utm_job_tier=2&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 150000.0,
@@ -264,6 +557,65 @@
     "Stakeholder Management"
    ],
    "posted": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": "aRDiLKIu9DPjIi2",
+   "title": "Clinical Informaticist (R37)",
+   "company": "R1 RCM",
+   "url": "https://aiapply.co/jobs/aRDiLKIu9DPjIi2?l=2250f&utm_source=github&utm_medium=readme&utm_content=aRDiLKIu9DPjIi2&utm_job_tier=4&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "TX"
+   ],
+   "salary_min": 154000.0,
+   "salary_max": 297000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Healthcare"
+   ],
+   "skills": [
+    "C-CDA",
+    "Clinical informatics",
+    "CPT/HCPCS",
+    "FHIR",
+    "HL7",
+    "ICD-10-CM/PCS",
+    "LOINC",
+    "RxNorm",
+    "SNOMED CT",
+    "X12"
+   ],
+   "posted": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": "dXNAfWUdJQVyuvj",
+   "title": "Strategic Growth Manager (Account Executive)",
+   "company": "Savvy",
+   "url": "https://aiapply.co/jobs/dXNAfWUdJQVyuvj?l=2250f&utm_source=github&utm_medium=readme&utm_content=dXNAfWUdJQVyuvj&utm_job_tier=2&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 250000.0,
+   "salary_max": 285000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Sales"
+   ],
+   "skills": [
+    "AI technologies",
+    "business development",
+    "consultative selling",
+    "CRM tools",
+    "deal closing",
+    "financial services",
+    "negotiation",
+    "relationship building",
+    "sales"
+   ],
+   "posted": "2026-12-25T16:12:50Z"
   },
   {
    "id": "TsBcWdtJrNze0Qp",
@@ -297,7 +649,7 @@
    "id": "voKZ6A57zEn2YHq",
    "title": "Vice President of Finance, WhyHunger",
    "company": "Mirkin Solutions - Your People Operations People",
-   "url": "https://aiapply.co/jobs/voKZ6A57zEn2YHq?l=2250f&utm_source=github&utm_medium=readme&utm_content=voKZ6A57zEn2YHq&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/voKZ6A57zEn2YHq?l=2250f&utm_source=github&utm_medium=readme&utm_content=voKZ6A57zEn2YHq&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 175000.0,
@@ -944,35 +1296,6 @@
    "posted": "2026-12-24T22:27:24Z"
   },
   {
-   "id": "pm8Q35Mu1Pi6akd",
-   "title": "Senior D365 Contact Center Functional Consultant (CCaaS / Omnichannel SME)",
-   "company": "CompQsoft Digital",
-   "url": "https://aiapply.co/jobs/pm8Q35Mu1Pi6akd?l=2250f&utm_source=github&utm_medium=readme&utm_content=pm8Q35Mu1Pi6akd&utm_job_tier=2&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 160000.0,
-   "salary_max": 180000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Business requirements gathering",
-    "Client workshop facilitation",
-    "Contact center solution design",
-    "Dynamics 365 Contact Center (CCaaS)",
-    "Functional consulting",
-    "IVR design",
-    "Microsoft Dynamics 365 Customer Service",
-    "Omnichannel for Customer Service",
-    "Queue management",
-    "Voice routing"
-   ],
-   "posted": "2026-12-24T22:27:24Z"
-  },
-  {
    "id": "sPoJIQjKulp4kyJ",
    "title": "Senior Solution Architect",
    "company": "CompQsoft Digital",
@@ -1060,35 +1383,6 @@
    "posted": "2026-12-24T22:13:32Z"
   },
   {
-   "id": "UfNCRJOp0D9tNk4",
-   "title": "Distributed Systems Engineer (Data Platform)",
-   "company": "Censys",
-   "url": "https://aiapply.co/jobs/UfNCRJOp0D9tNk4?l=2250f&utm_source=github&utm_medium=readme&utm_content=UfNCRJOp0D9tNk4&utm_job_tier=2&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 151000.0,
-   "salary_max": 206000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "AI",
-    "cloud computing",
-    "databases",
-    "distributed systems",
-    "fault tolerance",
-    "Go",
-    "message queue technologies",
-    "reliability",
-    "REST",
-    "scalability"
-   ],
-   "posted": "2026-12-24T22:07:47Z"
-  },
-  {
    "id": "qUjvPOiCK0LFpYS",
    "title": "Senior Serdes Characterization & Post-Silicon Validation Engineer",
    "company": "K2 Space",
@@ -1121,7 +1415,7 @@
    "id": "LT1yYjxEZrbKUJA",
    "title": "Senior RF/mmWave Post-Silicon Validation Engineer",
    "company": "K2 Space",
-   "url": "https://aiapply.co/jobs/LT1yYjxEZrbKUJA?l=2250f&utm_source=github&utm_medium=readme&utm_content=LT1yYjxEZrbKUJA&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/LT1yYjxEZrbKUJA?l=2250f&utm_source=github&utm_medium=readme&utm_content=LT1yYjxEZrbKUJA&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 170000.0,
@@ -1237,7 +1531,7 @@
    "id": "5zqMwnSbcJW06oy",
    "title": "Senior Cloud Security Engineer",
    "company": "Cherokee Federal",
-   "url": "https://aiapply.co/jobs/5zqMwnSbcJW06oy?l=2250f&utm_source=github&utm_medium=readme&utm_content=5zqMwnSbcJW06oy&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/5zqMwnSbcJW06oy?l=2250f&utm_source=github&utm_medium=readme&utm_content=5zqMwnSbcJW06oy&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 160000.0,
@@ -1295,7 +1589,7 @@
    "id": "xthwiScT9esXfSL",
    "title": "Director, Revenue Operations",
    "company": "Thorn",
-   "url": "https://aiapply.co/jobs/xthwiScT9esXfSL?l=2250f&utm_source=github&utm_medium=readme&utm_content=xthwiScT9esXfSL&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/xthwiScT9esXfSL?l=2250f&utm_source=github&utm_medium=readme&utm_content=xthwiScT9esXfSL&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 165000.0,
@@ -1324,7 +1618,7 @@
    "id": "qUjvZCiCK0LFpYS",
    "title": "Vice President, Sales",
    "company": "Thorn",
-   "url": "https://aiapply.co/jobs/qUjvZCiCK0LFpYS?l=2250f&utm_source=github&utm_medium=readme&utm_content=qUjvZCiCK0LFpYS&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/qUjvZCiCK0LFpYS?l=2250f&utm_source=github&utm_medium=readme&utm_content=qUjvZCiCK0LFpYS&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 300000.0,
@@ -1440,7 +1734,7 @@
    "id": "RM4YSxV0PtgE5as",
    "title": "Managing Director, District Programs",
    "company": "Jacq Bennett Consulting",
-   "url": "https://aiapply.co/jobs/RM4YSxV0PtgE5as?l=2250f&utm_source=github&utm_medium=readme&utm_content=RM4YSxV0PtgE5as&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/RM4YSxV0PtgE5as?l=2250f&utm_source=github&utm_medium=readme&utm_content=RM4YSxV0PtgE5as&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 160000.0,
@@ -2314,7 +2608,7 @@
    "id": "sPQP4AjKulp4kyJ",
    "title": "Head of Research & Development",
    "company": "Aegis Ventures",
-   "url": "https://aiapply.co/jobs/sPQP4AjKulp4kyJ?l=2250f&utm_source=github&utm_medium=readme&utm_content=sPQP4AjKulp4kyJ&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/sPQP4AjKulp4kyJ?l=2250f&utm_source=github&utm_medium=readme&utm_content=sPQP4AjKulp4kyJ&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 150000.0,
@@ -2844,6 +3138,35 @@
    "posted": "2026-12-24T00:00:00Z"
   },
   {
+   "id": "QxNXcZ9ALzIqX3l",
+   "title": "Senior Director, Regulatory Affairs",
+   "company": "Insmed Incorporated",
+   "url": "https://aiapply.co/jobs/QxNXcZ9ALzIqX3l?l=2250f&utm_source=github&utm_medium=readme&utm_content=QxNXcZ9ALzIqX3l&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "NJ"
+   ],
+   "salary_min": 222000.0,
+   "salary_max": 303000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Healthcare"
+   ],
+   "skills": [
+    "Documentation Review",
+    "Drug Development Process",
+    "FDA",
+    "Global Regulatory Requirements",
+    "Life Sciences",
+    "Regulatory Affairs",
+    "Regulatory Submissions",
+    "Risk Assessment"
+   ],
+   "posted": "2026-12-24T00:00:00Z"
+  },
+  {
    "id": "S7i1Wvabf0EVMZP",
    "title": "Director, Federal PPS & Partner Delivery (Remote)",
    "company": "CrowdStrike",
@@ -3314,7 +3637,7 @@
    "id": "zZUG0g76wJ1N7Bj",
    "title": "Product Designer (Growth)",
    "company": "Vizcom",
-   "url": "https://aiapply.co/jobs/zZUG0g76wJ1N7Bj?l=2250f&utm_source=github&utm_medium=readme&utm_content=zZUG0g76wJ1N7Bj&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/zZUG0g76wJ1N7Bj?l=2250f&utm_source=github&utm_medium=readme&utm_content=zZUG0g76wJ1N7Bj&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 170000.0,
@@ -3724,7 +4047,7 @@
    "id": "NBZGMoCmerfySwi",
    "title": "Growth GM | Arizona, Washington, or Illinois",
    "company": "Clarity Pediatrics",
-   "url": "https://aiapply.co/jobs/NBZGMoCmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NBZGMoCmerfySwi&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/NBZGMoCmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NBZGMoCmerfySwi&utm_job_tier=2&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [
     "AZ",
@@ -3962,7 +4285,7 @@
    "id": "4v8PKHXAibel2N5",
    "title": "Regional Sales Manager",
    "company": "BigID",
-   "url": "https://aiapply.co/jobs/4v8PKHXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4v8PKHXAibel2N5&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/4v8PKHXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4v8PKHXAibel2N5&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 300000.0,
@@ -4752,7 +5075,7 @@
    "id": "8DcLJ7nU0Ty6BH4",
    "title": "Sr. Director, Media Partnerships",
    "company": "DeepIntent",
-   "url": "https://aiapply.co/jobs/8DcLJ7nU0Ty6BH4?l=2250f&utm_source=github&utm_medium=readme&utm_content=8DcLJ7nU0Ty6BH4&utm_job_tier=2&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/8DcLJ7nU0Ty6BH4?l=2250f&utm_source=github&utm_medium=readme&utm_content=8DcLJ7nU0Ty6BH4&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 175000.0,
@@ -5425,7 +5748,7 @@
    "id": "4v8yiaXAibel2N5",
    "title": "VP, Engineering",
    "company": "Thyme Care",
-   "url": "https://aiapply.co/jobs/4v8yiaXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4v8yiaXAibel2N5&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/4v8yiaXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4v8yiaXAibel2N5&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 280500.0,
@@ -5478,6 +5801,35 @@
     "TypeScript"
    ],
    "posted": "2026-12-23T20:08:32Z"
+  },
+  {
+   "id": "Vp6U66G8MJrCtA9",
+   "title": "Software Engineer - Fullstack, US Remote",
+   "company": "Brigit",
+   "url": "https://aiapply.co/jobs/Vp6U66G8MJrCtA9?l=2250f&utm_source=github&utm_medium=readme&utm_content=Vp6U66G8MJrCtA9&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 155000.0,
+   "salary_max": 170000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "AI tooling",
+    "Docker",
+    "GraphQL",
+    "Java",
+    "Kubernetes",
+    "React",
+    "React Native",
+    "REST API",
+    "SQL",
+    "TypeScript"
+   ],
+   "posted": "2026-12-23T20:07:31Z"
   },
   {
    "id": "OH3jYs4nDoiWVSY",
@@ -5657,7 +6009,7 @@
    "id": "9cG7BRNjJ4ct8XA",
    "title": "Director, Content Strategy",
    "company": "Code and Theory",
-   "url": "https://aiapply.co/jobs/9cG7BRNjJ4ct8XA?l=2250f&utm_source=github&utm_medium=readme&utm_content=9cG7BRNjJ4ct8XA&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/9cG7BRNjJ4ct8XA?l=2250f&utm_source=github&utm_medium=readme&utm_content=9cG7BRNjJ4ct8XA&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 160000.0,
@@ -5893,7 +6245,7 @@
    "id": "dfwFF8UdJQVyuvj",
    "title": "Mission Executive, VA",
    "company": "Rise8",
-   "url": "https://aiapply.co/jobs/dfwFF8UdJQVyuvj?l=2250f&utm_source=github&utm_medium=readme&utm_content=dfwFF8UdJQVyuvj&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/dfwFF8UdJQVyuvj?l=2250f&utm_source=github&utm_medium=readme&utm_content=dfwFF8UdJQVyuvj&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 200000.0,
@@ -6164,7 +6516,7 @@
    "id": "9cGoGlNjJ4ct8XA",
    "title": "Senior Director, Intelligence/Connectivity Software Sales",
    "company": "Harmonic Inc.",
-   "url": "https://aiapply.co/jobs/9cGoGlNjJ4ct8XA?l=2250f&utm_source=github&utm_medium=readme&utm_content=9cGoGlNjJ4ct8XA&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/9cGoGlNjJ4ct8XA?l=2250f&utm_source=github&utm_medium=readme&utm_content=9cGoGlNjJ4ct8XA&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 175000.0,
@@ -6594,6 +6946,35 @@
     "Revenue Recognition"
    ],
    "posted": "2026-12-23T17:24:50Z"
+  },
+  {
+   "id": "OHpAcu4nDoiWVSY",
+   "title": "Product Manager - Internal Tools and AI",
+   "company": "Wave",
+   "url": "https://aiapply.co/jobs/OHpAcu4nDoiWVSY?l=2250f&utm_source=github&utm_medium=readme&utm_content=OHpAcu4nDoiWVSY&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 237500.0,
+   "salary_max": 237500.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Artificial Intelligence",
+    "Claude",
+    "Monday.com",
+    "Process Improvement",
+    "Product Development Lifecycle",
+    "Product Management",
+    "Slack",
+    "User Research",
+    "Workflow Automation",
+    "Workflow Design"
+   ],
+   "posted": "2026-12-23T17:22:38Z"
   },
   {
    "id": "ZufKlmpxgLvw2kc",
@@ -7202,7 +7583,7 @@
    "id": "9cG6xhNjJ4ct8XA",
    "title": "GTM Ops Business Partner",
    "company": "Profound",
-   "url": "https://aiapply.co/jobs/9cG6xhNjJ4ct8XA?l=2250f&utm_source=github&utm_medium=readme&utm_content=9cG6xhNjJ4ct8XA&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/9cG6xhNjJ4ct8XA?l=2250f&utm_source=github&utm_medium=readme&utm_content=9cG6xhNjJ4ct8XA&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 160000.0,
@@ -7518,33 +7899,61 @@
    "posted": "2026-12-23T15:42:46Z"
   },
   {
-   "id": "IV1MrOoptMhoKUB",
-   "title": "Senior Manager, Physical Infrastructure Engineering",
+   "id": "SzHRROabf0EVMZP",
+   "title": "Staff Product Designer, Console Experience",
    "company": "DigitalOcean",
-   "url": "https://aiapply.co/jobs/IV1MrOoptMhoKUB?l=2250f&utm_source=github&utm_medium=readme&utm_content=IV1MrOoptMhoKUB&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/SzHRROabf0EVMZP?l=2250f&utm_source=github&utm_medium=readme&utm_content=SzHRROabf0EVMZP&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
-   "salary_min": 156800.0,
-   "salary_max": 196000.0,
+   "salary_min": 192800.0,
+   "salary_max": 241000.0,
    "salary_period": "year",
    "experience": "Senior",
    "job_type": "Full-time",
    "categories": [
-    "Engineering"
+    "Technology"
    ],
    "skills": [
-    "Construction Management",
-    "Controls/Automation",
-    "Data Center Infrastructure",
-    "Electrical Engineering",
-    "Liquid Cooling Systems",
-    "Mechanical Engineering",
-    "Power Distribution",
-    "Root Cause Analysis",
-    "Safety Codes and Standards",
-    "Vendor Management"
+    "cloud infrastructure concepts",
+    "collaboration",
+    "design system",
+    "front-end knowledge",
+    "information architecture",
+    "interaction design",
+    "prototyping",
+    "UX design",
+    "visual design"
    ],
    "posted": "2026-12-23T15:42:45Z"
+  },
+  {
+   "id": "OH13ol4nDoiWVSY",
+   "title": "Principal Technical Product Manager, AI Growth Systems",
+   "company": "Pacaso",
+   "url": "https://aiapply.co/jobs/OH13ol4nDoiWVSY?l=2250f&utm_source=github&utm_medium=readme&utm_content=OH13ol4nDoiWVSY&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 200000.0,
+   "salary_max": 225000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "AI agents",
+    "AI orchestration",
+    "AI prompting",
+    "Customer identity resolution",
+    "Data modeling",
+    "Decisioning systems",
+    "Event modeling",
+    "Product architecture",
+    "Prototyping",
+    "System design"
+   ],
+   "posted": "2026-12-23T15:40:38Z"
   },
   {
    "id": "3Jx1YB8NbQpMk7J",
@@ -8159,6 +8568,35 @@
    "posted": "2026-12-23T14:29:30Z"
   },
   {
+   "id": "UXRfUbOp0D9tNk4",
+   "title": "Regional Sales Director, Enterprise",
+   "company": "Omni",
+   "url": "https://aiapply.co/jobs/UXRfUbOp0D9tNk4?l=2250f&utm_source=github&utm_medium=readme&utm_content=UXRfUbOp0D9tNk4&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 350000.0,
+   "salary_max": 400000.0,
+   "salary_period": "year",
+   "experience": "Manager",
+   "job_type": "Full-time",
+   "categories": [
+    "Sales"
+   ],
+   "skills": [
+    "BI",
+    "business development",
+    "coaching",
+    "CRM",
+    "data analytics",
+    "enterprise sales",
+    "ETL platforms",
+    "SaaS",
+    "sales",
+    "team leadership"
+   ],
+   "posted": "2026-12-23T14:19:12Z"
+  },
+  {
    "id": "cghvGDBRKEhUZTx",
    "title": "Associate Business Development Lead",
    "company": "NinjaOne",
@@ -8266,7 +8704,7 @@
    "id": "voDTw057zEn2YHq",
    "title": "Director of Paid Media",
    "company": "Certum Legal Solutions",
-   "url": "https://aiapply.co/jobs/voDTw057zEn2YHq?l=2250f&utm_source=github&utm_medium=readme&utm_content=voDTw057zEn2YHq&utm_job_tier=2&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/voDTw057zEn2YHq?l=2250f&utm_source=github&utm_medium=readme&utm_content=voDTw057zEn2YHq&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 160000.0,
@@ -8850,35 +9288,6 @@
    "posted": "2026-12-23T00:46:20Z"
   },
   {
-   "id": "U6o0duOp0D9tNk4",
-   "title": "Forward Deployed Software Engineer, JBLM (Active Clearance)",
-   "company": "Anduril Industries",
-   "url": "https://aiapply.co/jobs/U6o0duOp0D9tNk4?l=2250f&utm_source=github&utm_medium=readme&utm_content=U6o0duOp0D9tNk4&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 166000.0,
-   "salary_max": 253000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "C++",
-    "Computer Networking",
-    "Data Analysis",
-    "Data Processing",
-    "Distributed Systems",
-    "Go",
-    "Java",
-    "Python",
-    "Rust",
-    "Software Engineering"
-   ],
-   "posted": "2026-12-23T00:46:20Z"
-  },
-  {
    "id": "wb4w7FPdNF3UVJM",
    "title": "Senior Director, AGM Program Director, Ground Maneuver",
    "company": "Anduril Industries",
@@ -9081,7 +9490,7 @@
    "id": "3JxLfX8NbQpMk7J",
    "title": "Director Business Delivery - Remote",
    "company": "Martin’s Point Health Care",
-   "url": "https://aiapply.co/jobs/3JxLfX8NbQpMk7J?l=2250f&utm_source=github&utm_medium=readme&utm_content=3JxLfX8NbQpMk7J&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/3JxLfX8NbQpMk7J?l=2250f&utm_source=github&utm_medium=readme&utm_content=3JxLfX8NbQpMk7J&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 165546.85,
@@ -9110,7 +9519,7 @@
    "id": "3JxxiK8NbQpMk7J",
    "title": "Key Account Executive",
    "company": "Arrow Electronics",
-   "url": "https://aiapply.co/jobs/3JxxiK8NbQpMk7J?l=2250f&utm_source=github&utm_medium=readme&utm_content=3JxxiK8NbQpMk7J&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/3JxxiK8NbQpMk7J?l=2250f&utm_source=github&utm_medium=readme&utm_content=3JxxiK8NbQpMk7J&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [
     "VT",
@@ -9912,7 +10321,7 @@
    "id": "CWpHDMLrY6A4SNv",
    "title": "Principal Data Engineer",
    "company": "Lyric  - Clarity in motion.",
-   "url": "https://aiapply.co/jobs/CWpHDMLrY6A4SNv?l=5cca3&utm_source=github&utm_medium=readme&utm_content=CWpHDMLrY6A4SNv&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/CWpHDMLrY6A4SNv?l=5cca3&utm_source=github&utm_medium=readme&utm_content=CWpHDMLrY6A4SNv&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [
     "TN"
@@ -10003,7 +10412,7 @@
    "id": "CWpipKLrY6A4SNv",
    "title": "Director of Communications",
    "company": "Calbright College",
-   "url": "https://aiapply.co/jobs/CWpipKLrY6A4SNv?l=5d3c3&utm_source=github&utm_medium=readme&utm_content=CWpipKLrY6A4SNv&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/CWpipKLrY6A4SNv?l=5d3c3&utm_source=github&utm_medium=readme&utm_content=CWpipKLrY6A4SNv&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [
     "CA"
@@ -10149,37 +10558,6 @@
    "posted": "2026-12-23T00:00:00Z"
   },
   {
-   "id": "GhOiOeZDN3RWQUM",
-   "title": "Sr Manager, Enterprise Cyber Defense",
-   "company": "Dexcom",
-   "url": "https://aiapply.co/jobs/GhOiOeZDN3RWQUM?l=2250f&utm_source=github&utm_medium=readme&utm_content=GhOiOeZDN3RWQUM&utm_job_tier=4&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "CA"
-   ],
-   "salary_min": 205105.0,
-   "salary_max": 265430.0,
-   "salary_period": "year",
-   "experience": "Manager",
-   "job_type": "Full-time",
-   "categories": [
-    "Security & Safety"
-   ],
-   "skills": [
-    "Cyber Defense",
-    "Cybersecurity",
-    "Detection Engineering",
-    "Endpoint Detection and Response",
-    "Incident Response",
-    "Network Detection and Response",
-    "SIEM",
-    "SOAR",
-    "Threat Hunting",
-    "XDR"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
    "id": "HIJ8Qzv98UK2cy5",
    "title": "Medical Science Liaison - Texas Territory",
    "company": "Achieve Life Sciences",
@@ -10212,7 +10590,7 @@
    "id": "HIJA9pv98UK2cy5",
    "title": "Director, Case Management",
    "company": "Novartis",
-   "url": "https://aiapply.co/jobs/HIJA9pv98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HIJA9pv98UK2cy5&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/HIJA9pv98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HIJA9pv98UK2cy5&utm_job_tier=2&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [
     "AZ"
@@ -10243,7 +10621,7 @@
    "id": "HIJn9fv98UK2cy5",
    "title": "Director of Equipment Solutions",
    "company": "Agiliti",
-   "url": "https://aiapply.co/jobs/HIJn9fv98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HIJn9fv98UK2cy5&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/HIJn9fv98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HIJn9fv98UK2cy5&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 236950.72,
@@ -10595,7 +10973,7 @@
    "id": "NBZSjjCmerfySwi",
    "title": "Director, Strategic Customer Solutions",
    "company": "Roche",
-   "url": "https://aiapply.co/jobs/NBZSjjCmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NBZSjjCmerfySwi&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/NBZSjjCmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NBZSjjCmerfySwi&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 155800.0,
@@ -10685,7 +11063,7 @@
    "id": "OH3PmW4nDoiWVSY",
    "title": "Senior Director, Global Learning Services Sales and Delivery (GLS, Training)",
    "company": "Red Hat",
-   "url": "https://aiapply.co/jobs/OH3PmW4nDoiWVSY?l=2250f&utm_source=github&utm_medium=readme&utm_content=OH3PmW4nDoiWVSY&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
+   "url": "https://aiapply.co/jobs/OH3PmW4nDoiWVSY?l=2250f&utm_source=github&utm_medium=readme&utm_content=OH3PmW4nDoiWVSY&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
    "remote": "Fully remote",
    "states": [
     "WA",
@@ -10758,6 +11136,35 @@
     "Services business development",
     "Strategic planning",
     "Training services"
+   ],
+   "posted": "2026-12-23T00:00:00Z"
+  },
+  {
+   "id": "OH5dp74nDoiWVSY",
+   "title": "Staff Engineer",
+   "company": "Phreesia",
+   "url": "https://aiapply.co/jobs/OH5dp74nDoiWVSY?l=2250f&utm_source=github&utm_medium=readme&utm_content=OH5dp74nDoiWVSY&utm_job_tier=2&utm_campaign=high-paying-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 275000.0,
+   "salary_max": 325000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "AI Coding Tools",
+    "Architecture",
+    "Back-end Development",
+    "Cloud Platform",
+    "Database Management",
+    "Distributed Messaging",
+    "Front-end Development",
+    "Relational Databases",
+    "Software Engineering",
+    "System Modernization"
    ],
    "posted": "2026-12-23T00:00:00Z"
   },
@@ -11298,37 +11705,6 @@
    "posted": "2026-12-23T00:00:00Z"
   },
   {
-   "id": "aRDiLKIu9DPjIi2",
-   "title": "Clinical Informaticist (R37)",
-   "company": "R1 RCM",
-   "url": "https://aiapply.co/jobs/aRDiLKIu9DPjIi2?l=2250f&utm_source=github&utm_medium=readme&utm_content=aRDiLKIu9DPjIi2&utm_job_tier=4&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "TX"
-   ],
-   "salary_min": 154000.0,
-   "salary_max": 297000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Healthcare"
-   ],
-   "skills": [
-    "C-CDA",
-    "Clinical informatics",
-    "CPT/HCPCS",
-    "FHIR",
-    "HL7",
-    "ICD-10-CM/PCS",
-    "LOINC",
-    "RxNorm",
-    "SNOMED CT",
-    "X12"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
    "id": "aRiBWhIu9DPjIi2",
    "title": "Physical Medicine and Rehabilitation Medical Director",
    "company": "BlueCross BlueShield of South Carolina",
@@ -11649,421 +12025,6 @@
     "Regulatory Inspection Readiness",
     "Root Cause Analysis",
     "Trial Master File (TMF) Oversight"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "eXhT4rd5D1kZWBM",
-   "title": "Senior Director, Global Head of Talent Acquisition - BioPharma Services",
-   "company": "Thermo Fisher Scientific",
-   "url": "https://aiapply.co/jobs/eXhT4rd5D1kZWBM?l=2250f&utm_source=github&utm_medium=readme&utm_content=eXhT4rd5D1kZWBM&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "IL",
-    "MA",
-    "NC",
-    "CA"
-   ],
-   "salary_min": 220000.0,
-   "salary_max": 275000.0,
-   "salary_period": "year",
-   "experience": "Director",
-   "job_type": "Full-time",
-   "categories": [
-    "Human Resources"
-   ],
-   "skills": [
-    "Budget management",
-    "Change management",
-    "Digital transformation",
-    "Global recruiting operations",
-    "Recruiting analytics",
-    "Recruiting technology",
-    "Talent acquisition operating models",
-    "Talent acquisition strategy",
-    "Vendor management",
-    "Workforce planning"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "eXysZ0d5D1kZWBM",
-   "title": "Director, Investor Relations",
-   "company": "CNX",
-   "url": "https://aiapply.co/jobs/eXysZ0d5D1kZWBM?l=2250f&utm_source=github&utm_medium=readme&utm_content=eXysZ0d5D1kZWBM&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "IN",
-    "OH"
-   ],
-   "salary_min": 170000.0,
-   "salary_max": 190000.0,
-   "salary_period": "year",
-   "experience": "Director",
-   "job_type": "Full-time",
-   "categories": [
-    "Finance & Accounting"
-   ],
-   "skills": [
-    "Communication",
-    "Earnings Reporting",
-    "Financial Analysis",
-    "Financial Modeling",
-    "Interpersonal Skills",
-    "Investor Communications",
-    "Investor Relations",
-    "Market Analysis",
-    "SEC Compliance",
-    "Strategic Planning"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "fSbEzt6aTSO7Zzj",
-   "title": "Security Engineer",
-   "company": "Meta",
-   "url": "https://aiapply.co/jobs/fSbEzt6aTSO7Zzj?l=2250f&utm_source=github&utm_medium=readme&utm_content=fSbEzt6aTSO7Zzj&utm_job_tier=2&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 245812.0,
-   "salary_max": 297550.0,
-   "salary_period": "year",
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Application Security",
-    "Cybersecurity",
-    "Host Security",
-    "Infrastructure Security",
-    "Malware Analysis",
-    "Network Security",
-    "PHP",
-    "Python",
-    "Security Engineering",
-    "Threat Intelligence"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "fSbQQP6aTSO7Zzj",
-   "title": "Product Designer",
-   "company": "Meta",
-   "url": "https://aiapply.co/jobs/fSbQQP6aTSO7Zzj?l=2250f&utm_source=github&utm_medium=readme&utm_content=fSbQQP6aTSO7Zzj&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 229356.0,
-   "salary_max": 273240.0,
-   "salary_period": "year",
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Art & Design"
-   ],
-   "skills": [
-    "Design Systems",
-    "Interaction Design",
-    "Product Design",
-    "Prototyping",
-    "UI Design",
-    "Usability Testing",
-    "User Flows",
-    "User Research",
-    "Visual Design",
-    "Wireframing"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "gy0YXmFvrwiOFLn",
-   "title": "Acera Senior Account Executive - Hattiesburg, MS",
-   "company": "SOLVENTUM",
-   "url": "https://aiapply.co/jobs/gy0YXmFvrwiOFLn?l=2250f&utm_source=github&utm_medium=readme&utm_content=gy0YXmFvrwiOFLn&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "MS"
-   ],
-   "salary_min": 175000.0,
-   "salary_max": 300000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Sales"
-   ],
-   "skills": [
-    "Account management",
-    "Clinical education",
-    "Medical device sales",
-    "Medical field sales",
-    "Operating room case support",
-    "Pharmaceutical sales",
-    "Product demonstrations",
-    "Sales forecasting",
-    "Surgeon and clinician relationship management",
-    "Territory sales management"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "gyGkl6FvrwiOFLn",
-   "title": "Senior Director, Strategic Account",
-   "company": "Genesys",
-   "url": "https://aiapply.co/jobs/gyGkl6FvrwiOFLn?l=2250f&utm_source=github&utm_medium=readme&utm_content=gyGkl6FvrwiOFLn&utm_job_tier=4&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 187000.0,
-   "salary_max": 328800.0,
-   "salary_period": "year",
-   "experience": "Director",
-   "job_type": "Full-time",
-   "categories": [
-    "Sales"
-   ],
-   "skills": [
-    "Account strategy",
-    "Enterprise software sales",
-    "Executive relationship management",
-    "New logo acquisition",
-    "Pipeline management",
-    "Revenue growth",
-    "Sales forecasting",
-    "Sales team leadership",
-    "Strategic account management",
-    "Territory management"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "iOjs5VlmuFbQSGE",
-   "title": "Senior Principal TPM, Kinetic AI-First PDLC",
-   "company": "Vertex Inc.",
-   "url": "https://aiapply.co/jobs/iOjs5VlmuFbQSGE?l=2250f&utm_source=github&utm_medium=readme&utm_content=iOjs5VlmuFbQSGE&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 191500.0,
-   "salary_max": 249000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Agile Methodologies",
-    "Enterprise Transformation",
-    "Extreme Programming (XP)",
-    "Operating Model Design",
-    "Product Development Lifecycle (PDLC)",
-    "Program Execution",
-    "SAFe",
-    "Scrum",
-    "Stakeholder Management",
-    "Technical Program Management"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "j30fQCAWIFAl3OE",
-   "title": "Director, Product Marketing – Managed Services",
-   "company": "Rimini Street",
-   "url": "https://aiapply.co/jobs/j30fQCAWIFAl3OE?l=2250f&utm_source=github&utm_medium=readme&utm_content=j30fQCAWIFAl3OE&utm_job_tier=4&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 155000.0,
-   "salary_max": 210000.0,
-   "salary_period": "year",
-   "experience": "Director",
-   "job_type": "Full-time",
-   "categories": [
-    "Marketing"
-   ],
-   "skills": [
-    "B2B marketing",
-    "Enterprise software",
-    "Go-to-market strategy",
-    "Managed services marketing",
-    "Positioning and messaging",
-    "Pricing and packaging",
-    "Product launches",
-    "Product marketing",
-    "SaaS marketing",
-    "Sales enablement"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "j3Q0vbAWIFAl3OE",
-   "title": "MOFE Manufacturing Readiness",
-   "company": "Meta",
-   "url": "https://aiapply.co/jobs/j3Q0vbAWIFAl3OE?l=2250f&utm_source=github&utm_medium=readme&utm_content=j3Q0vbAWIFAl3OE&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 170000.0,
-   "salary_max": 234000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Engineering"
-   ],
-   "skills": [
-    "Capacity planning",
-    "Cross-functional collaboration",
-    "Logistics planning",
-    "Manufacturing operations",
-    "Manufacturing quality",
-    "Manufacturing readiness",
-    "Process improvement",
-    "Production scheduling",
-    "Supplier management",
-    "Supply chain planning"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "j3Q74eAWIFAl3OE",
-   "title": "Principal Strategic Partner Manager",
-   "company": "cloud software group",
-   "url": "https://aiapply.co/jobs/j3Q74eAWIFAl3OE?l=2250f&utm_source=github&utm_medium=readme&utm_content=j3Q74eAWIFAl3OE&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "FL",
-    "IL",
-    "TX",
-    "MD",
-    "MS",
-    "AL",
-    "MN",
-    "KS",
-    "AR",
-    "WV",
-    "DE",
-    "NH",
-    "OR",
-    "MT",
-    "NY",
-    "NC",
-    "NM",
-    "OK",
-    "LA",
-    "NJ",
-    "PA",
-    "WI",
-    "GA",
-    "RI",
-    "KY"
-   ],
-   "salary_min": 152626.0,
-   "salary_max": 260992.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Management & Leadership"
-   ],
-   "skills": [
-    "Business Development",
-    "Co-marketing",
-    "Cross-functional Leadership",
-    "Executive Stakeholder Management",
-    "Go-to-Market Strategy",
-    "Joint Business Planning",
-    "Partner Enablement",
-    "Partner Relationship Management",
-    "Sales Strategy",
-    "Strategic Partner Management"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "j3QkUjAWIFAl3OE",
-   "title": "Director of Alliances",
-   "company": "Concord USA",
-   "url": "https://aiapply.co/jobs/j3QkUjAWIFAl3OE?l=2250f&utm_source=github&utm_medium=readme&utm_content=j3QkUjAWIFAl3OE&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "MN"
-   ],
-   "salary_min": 150000.0,
-   "salary_max": 200000.0,
-   "salary_period": "year",
-   "experience": "Director",
-   "job_type": "Full-time",
-   "categories": [
-    "Sales"
-   ],
-   "skills": [
-    "Account Planning",
-    "Alliance Management",
-    "Business Development",
-    "Channel Sales",
-    "Co-Selling",
-    "Deal Registration",
-    "Partner Management",
-    "Partner Programs",
-    "Pipeline Management",
-    "Technology Partnerships"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "j3QmdwAWIFAl3OE",
-   "title": "Director, Threat Protection & AI Security-Microsoft Consulting Services",
-   "company": "Cyclotron, Inc.",
-   "url": "https://aiapply.co/jobs/j3QmdwAWIFAl3OE?l=2250f&utm_source=github&utm_medium=readme&utm_content=j3QmdwAWIFAl3OE&utm_job_tier=3&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 150000.0,
-   "salary_max": 200000.0,
-   "salary_period": "year",
-   "experience": "Manager",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "AI Agent Security",
-    "Enterprise Security Deployments",
-    "Entra ID Protection",
-    "Microsoft Defender XDR",
-    "Microsoft Sentinel",
-    "People Management",
-    "Presales",
-    "Project Delivery",
-    "Stakeholder Communication",
-    "Technical Writing"
-   ],
-   "posted": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "j3QnTeAWIFAl3OE",
-   "title": "International Surveyor MD/RN",
-   "company": "Joint Commission",
-   "url": "https://aiapply.co/jobs/j3QnTeAWIFAl3OE?l=2250f&utm_source=github&utm_medium=readme&utm_content=j3QnTeAWIFAl3OE&utm_job_tier=1&utm_campaign=high-paying-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 172000.0,
-   "salary_max": 221500.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Healthcare"
-   ],
-   "skills": [
-    "Clinical record review",
-    "Healthcare accreditation",
-    "Healthcare quality improvement",
-    "Healthcare standards compliance",
-    "Healthcare standards interpretation",
-    "Healthcare systems analysis",
-    "Interviewing",
-    "Patient safety",
-    "Report writing",
-    "Surveying and auditing"
    ],
    "posted": "2026-12-23T00:00:00Z"
   }
